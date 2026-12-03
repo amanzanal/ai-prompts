@@ -14,7 +14,10 @@ logger = logging.getLogger("PromptEngine")
 
 # --- CONTRATOS DE DATOS (Pydantic) ---
 TargetAIType = Literal["ChatGPT", "Midjourney", "Claude", "DALL-E", "Stable Diffusion"]
-ObjectiveType = Literal["Crear imagen", "Redactar", "Código", "Análisis"]
+ObjectiveType = Literal[
+    "Crear imagen", "Redactar", "Código", "Análisis",
+    "Image Generation", "Writing", "Coding", "Analysis"
+]
 RegisterType = Literal["Formal", "Informal", "Neutro"]
 
 class EngineInput(BaseModel):
@@ -148,17 +151,3 @@ class PromptEngine:
         except Exception as e:
             logger.error(f"Error crítico en el motor de prompts: {e}")
             raise RuntimeError(f"Fallo en la inferencia del PromptEngine: {e}")
-
-# --- PRUEBA LOCAL ---
-if __name__ == "__main__":
-    engine = PromptEngine()
-    test_input = EngineInput(
-        raw_prompt="función para ordenar una lista en python",
-        target_ai="Claude",
-        objective="Código",
-        register="Formal",
-        sub_type="Crear nueva función / script",
-        tech_language="Python"
-    )
-    res = engine.generate(test_input)
-    print(res.model_dump_json(indent=2))

@@ -8,7 +8,11 @@ export async function generateProfessionalPrompt(payload) {
     });
 
     if (!response.ok) {
-        throw new Error('Error al conectar con el servidor de IA.');
+        const errorData = await response.json().catch(() => ({}));
+        const detailMsg = typeof errorData.detail === 'string' 
+            ? errorData.detail 
+            : JSON.stringify(errorData.detail || 'Error desconocido');
+        throw new Error(`Error del servidor: ${detailMsg}`);
     }
     return await response.json();
 }

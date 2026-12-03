@@ -14,9 +14,11 @@ export const translations = {
         
         // Registro / Tono
         register_label: "Registro de Lenguaje",
-        register_formal: "Formal / Corporativo",
-        register_informal: "Informal / Cercano",
-        register_neutral: "Neutro / Técnico",
+        register_options: {
+            formal: "Formal / Corporativo",
+            informal: "Informal / Cercano",
+            neutral: "Neutro / Técnico"
+        },
 
         // Objetivos
         obj_redactar_title: "Redactar",
@@ -40,16 +42,6 @@ export const translations = {
         audience_placeholder: "Ej: Dirigido a un mánager de RRHH o equipo directivo",
 
         code_lang_label: "Lenguaje / Tecnología",
-        code_lang_placeholder: "Ej: Python, TypeScript, SQL",
-        code_action_label: "Acción Principal",
-        code_options: {
-            create: "Crear nueva función / script",
-            refactor: "Refactorizar y optimizar",
-            debug: "Depurar errores (Debugging)",
-            tests: "Escribir pruebas unitarias"
-        },
-        
-        code_lang_label: "Lenguaje / Tecnología",
         code_lang_options: {
             python: "Python",
             javascript: "JavaScript / TypeScript",
@@ -58,6 +50,13 @@ export const translations = {
             java_csharp: "Java / C#",
             cpp: "C++ / Rust",
             other: "Otro / General"
+        },
+        code_action_label: "Acción Principal",
+        code_options: {
+            create: "Crear nueva función / script",
+            refactor: "Refactorizar y optimizar",
+            debug: "Depurar errores (Debugging)",
+            tests: "Escribir pruebas unitarias"
         },
 
         image_mode_label: "Modo de Imagen",
@@ -88,9 +87,11 @@ export const translations = {
 
         // Register / Tone
         register_label: "Language Register",
-        register_formal: "Formal / Corporate",
-        register_informal: "Informal / Casual",
-        register_neutral: "Neutral / Technical",
+        register_options: {
+            formal: "Formal / Corporate",
+            informal: "Informal / Casual",
+            neutral: "Neutral / Technical"
+        },
 
         // Objectives
         obj_redactar_title: "Writing",
@@ -114,16 +115,6 @@ export const translations = {
         audience_placeholder: "E.g.: Directed to an HR manager or executive team",
 
         code_lang_label: "Language / Tech Stack",
-        code_lang_placeholder: "E.g.: Python, TypeScript, SQL",
-        code_action_label: "Primary Action",
-        code_options: {
-            create: "Create new function / script",
-            refactor: "Refactor & optimize",
-            debug: "Debug errors",
-            tests: "Write unit tests"
-        },
-
-        code_lang_label: "Language / Tech Stack",
         code_lang_options: {
             python: "Python",
             javascript: "JavaScript / TypeScript",
@@ -132,6 +123,13 @@ export const translations = {
             java_csharp: "Java / C#",
             cpp: "C++ / Rust",
             other: "Other / General"
+        },
+        code_action_label: "Primary Action",
+        code_options: {
+            create: "Create new function / script",
+            refactor: "Refactor & optimize",
+            debug: "Debug errors",
+            tests: "Write unit tests"
         },
 
         image_mode_label: "Image Mode",
